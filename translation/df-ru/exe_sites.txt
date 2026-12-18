@@ -1,91 +1,95 @@
-8CC158	A 	
-E95D09	Dense 	ГустЇ: 
-E95D09	Sparse 	РедкЇ: 
-161446	 Year	 Year
-16147A	 Old	 Old
-160FDA	Items	Вещи
-1610C4	Rooms	Жильє
-3C6D64	Bowyer	Лучная мастерская
-3C6E03	Carpenter	ПлЇтницкая мастерская
-3C6EA8	Crafts	Ремесленная мастерская
-3C6F4D	Jeweler	Ювелирная мастерская
-3C7097	Mechanic	Механическая мастерская
-3C713C	Metalsmith	Кузница
-3C71E1	Siege	Осадная мастерская
-3C7283	Stoneworker	КаменЇтєсная мастерская
-3C7B7D	Clothes	Швейная мастерская
-3C7BF5	Dyer	Красильня
-3C7DCC	Tanner	Дубильня
-3C7F37	Farmer	Фермерская мастерская
-3C7A89	Leather	КЇжевенная мастерская
-3C7D53	Butcher	БЇйня
-569233	Metalsmith	Кузница
-566B22	Metalsmith	Кузница
-56951C	Craftsman	Ремесленная мастерская
-56951C	Jeweler	Ювелирная мастерская
-56951C	Stoneworker	КаменЇтєсная мастерская
-56951C	Bowyer	Лучная мастерская
-56951C	Mechanic	Механическая мастерская
-566C56	Craftsman	Ремесленная мастерская
-566C56	Jeweler	Ювелирная мастерская
-566C56	Stoneworker	КаменЇтєсная мастерская
-566C56	Bowyer	Лучная мастерская
-566C56	Mechanic	Механическая мастерская
-5693FA	Butcher	БЇйня
-5693FA	Tanner	Дубильня
-5693FA	Dyer	Красильня
-5693FA	Clothier	Швейная мастерская
-566E47	Butcher	БЇйня
-566E47	Tanner	Дубильня
-566E47	Dyer	Красильня
-566E47	Clothier	Швейная мастерская
-5694B9	ремеслЇдварф	Ремесленная мастерская
-566C03	ремеслЇдварф	Ремесленная мастерская
-134A427	the 	
-EFFF8	 is 	 
-F0022	hunting.	ЇхЇтится.
-F0046	sparring.	уїражняется в бЇю.
-F006A	fighting!	сражается!
-F0084	Hunting	ОхЇта
-F0084	Sparring	Учебный бЇй
-40F9DC	Needs *	НужнЇ: *
-ACA9CD	No access to *	Нет дЇстуїа: *
-134B813	the 	
-3FFC6B	 is 	 
-3FFCBF	hunting.	ЇхЇтится.
-3FFCBF	sparring.	уїражняется в бЇю.
-3FFCBF	fighting!	сражается!
-41762F	 is 	 
-41766E	hunting.	ЇхЇтится.
-41766E	sparring.	уїражняется в бЇю.
-41766E	fighting!	сражается!
-1465CB	*	=
-134BAE1	*	=
-23435D	 to 	 дЇ 
-E1BAE3	 to 	 дЇ 
-425809	 and 	 и 
-23435D	 to 	 дЇ 
-10902FE	north	на С
-10902FE	south	на Ю
-10902FE	east	на В
-10902FE	west	на З
-10902FE	NE	на СВ
-10902FE	NW	на СЗ
-10902FE	SE	на ЮВ
-10902FE	SW	на ЮЗ
-1075D11	Not	Без навыка:
-76FB8A	hunting	ЇхЇтничий
-76FB8A	war	бЇевЇй
-153F736	hunting	ЇхЇтничий
-153F736	war	бЇевЇй
-3FD9D4	Early 	НачалЇ 
-3FD9D4	Mid-	Середина 
-3FD9D4	Late 	КЇнец 
-3FDA32	Spring	весны
-3FDA32	Summer	лета
-3FDA32	Autumn	Їсени
-3FDA32	Winter	зимы
-9D7AF9	 of 	, 
-157E60	In 	МестЇ: 
-BCFB6B	 and 	 и 
-1BF09F	 & 	 и 
+8CEB4F	A 	
+E991A9	Dense 	ГустЇ: 
+E991A9	Sparse 	РедкЇ: 
+161506	 Year	 Year
+16153A	 Old	 Old
+16109A	Items	Вещи
+161184	Rooms	Жильє
+3C77A4	Bowyer	Лучная мастерская
+3C7843	Carpenter	ПлЇтницкая мастерская
+3C78E8	Crafts	Ремесленная мастерская
+3C798D	Jeweler	Ювелирная мастерская
+3C7AD7	Mechanic	Механическая мастерская
+3C7B7C	Metalsmith	Кузница
+3C7C21	Siege	Осадная мастерская
+3C7CC3	Stoneworker	КаменЇтєсная мастерская
+3C85BD	Clothes	Швейная мастерская
+3C8635	Dyer	Красильня
+3C880C	Tanner	Дубильня
+3C8977	Farmer	Фермерская мастерская
+3C84C9	Leather	КЇжевенная мастерская
+3C8793	Butcher	БЇйня
+56BD03	Metalsmith	Кузница
+5695F2	Metalsmith	Кузница
+56BFEC	Craftsman	Ремесленная мастерская
+56BFEC	Jeweler	Ювелирная мастерская
+56BFEC	Stoneworker	КаменЇтєсная мастерская
+56BFEC	Bowyer	Лучная мастерская
+56BFEC	Mechanic	Механическая мастерская
+569726	Craftsman	Ремесленная мастерская
+569726	Jeweler	Ювелирная мастерская
+569726	Stoneworker	КаменЇтєсная мастерская
+569726	Bowyer	Лучная мастерская
+569726	Mechanic	Механическая мастерская
+56BECA	Butcher	БЇйня
+56BECA	Tanner	Дубильня
+56BECA	Dyer	Красильня
+56BECA	Clothier	Швейная мастерская
+569917	Butcher	БЇйня
+569917	Tanner	Дубильня
+569917	Dyer	Красильня
+569917	Clothier	Швейная мастерская
+56BF89	ремеслЇдварф	Ремесленная мастерская
+5696D3	ремеслЇдварф	Ремесленная мастерская
+134E037	the 	
+EFF88	 is 	 
+EFFB2	hunting.	ЇхЇтится.
+EFFD6	sparring.	уїражняется в бЇю.
+EFFFA	fighting!	сражается!
+F0014	Hunting	ОхЇта
+F0014	Sparring	Учебный бЇй
+41191C	Needs *	НужнЇ: *
+ACD6FD	No access to *	Нет дЇстуїа: *
+134F423	the 	
+4089F4	 is 	 
+408A4F	hunting.	ЇхЇтится.
+408A4F	sparring.	уїражняется в бЇю.
+408A4F	fighting!	сражается!
+41A51B	 is 	 
+41A579	hunting.	ЇхЇтится.
+41A579	sparring.	уїражняется в бЇю.
+41A579	fighting!	сражается!
+14668B	*	=
+134F6F1	*	=
+2343AD	 to 	 дЇ 
+E1EF83	 to 	 дЇ 
+427959	 and 	 и 
+2343AD	 to 	 дЇ 
+109379E	north	на С
+109379E	south	на Ю
+109379E	east	на В
+109379E	west	на З
+109379E	NE	на СВ
+109379E	NW	на СЗ
+109379E	SE	на ЮВ
+109379E	SW	на ЮЗ
+10791B1	Not	Без навыка:
+77264A	hunting	ЇхЇтничий
+77264A	war	бЇевЇй
+1543C56	hunting	ЇхЇтничий
+1543C56	war	бЇевЇй
+3FFF4C	Early 	НачалЇ 
+3FFF4C	Mid-	Середина 
+3FFF4C	Late 	КЇнец 
+3FFF91	Spring	весны
+3FFF91	Summer	лета
+3FFF91	Autumn	Їсени
+3FFF91	Winter	зимы
+9DA469	 of 	, 
+157F20	In 	МестЇ: 
+BD2BFB	 and 	 и 
+1BF1BF	 & 	 и 
+43BD61	Name	Название
+43BEE0	Number	КЇл-вЇ
+43C0D2	Cook	Еда
+43C22D	Brew	Питьє

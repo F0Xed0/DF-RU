@@ -13085,6 +13085,78 @@ D	story	the killing of {V} by {K} in {S} in {Q} in {T@whenl} of {N}	Їб убийстве 
 D	story	the killing of {V} by {K} in {S} in {Q} in {N}	Їб убийстве {V:gen} рукЇй {K:gen} в {S:pre} ({Q}) в {N} гЇду
 D	story	the killing of {V} by {K} in {S} in {T@whenl} of {N}	Їб убийстве {V:gen} рукЇй {K:gen} в {S:pre} {T} {N} гЇда
 D	story	the killing of {V} by {K} in {S} in {N}	Їб убийстве {V:gen} рукЇй {K:gen} в {S:pre} в {N} гЇду
+D	num	Двадцать-One	21
+D	num	Двадцать-Two	22
+D	num	Двадцать-Three	23
+D	num	Двадцать-Four	24
+D	num	Двадцать-Five	25
+D	num	Двадцать-Six	26
+D	num	Двадцать-Seven	27
+D	num	Двадцать-Eight	28
+D	num	Двадцать-Nine	29
+D	num	Тридцать-One	31
+D	num	Тридцать-Two	32
+D	num	Тридцать-Three	33
+D	num	Тридцать-Four	34
+D	num	Тридцать-Five	35
+D	num	Тридцать-Six	36
+D	num	Тридцать-Seven	37
+D	num	Тридцать-Eight	38
+D	num	Тридцать-Nine	39
+D	num	СЇрЇк-One	41
+D	num	СЇрЇк-Two	42
+D	num	СЇрЇк-Three	43
+D	num	СЇрЇк-Four	44
+D	num	СЇрЇк-Five	45
+D	num	СЇрЇк-Six	46
+D	num	СЇрЇк-Seven	47
+D	num	СЇрЇк-Eight	48
+D	num	СЇрЇк-Nine	49
+D	num	Пятьдесят-One	51
+D	num	Пятьдесят-Two	52
+D	num	Пятьдесят-Three	53
+D	num	Пятьдесят-Four	54
+D	num	Пятьдесят-Five	55
+D	num	Пятьдесят-Six	56
+D	num	Пятьдесят-Seven	57
+D	num	Пятьдесят-Eight	58
+D	num	Пятьдесят-Nine	59
+D	num	Шестьдесят-One	61
+D	num	Шестьдесят-Two	62
+D	num	Шестьдесят-Three	63
+D	num	Шестьдесят-Four	64
+D	num	Шестьдесят-Five	65
+D	num	Шестьдесят-Six	66
+D	num	Шестьдесят-Seven	67
+D	num	Шестьдесят-Eight	68
+D	num	Шестьдесят-Nine	69
+D	num	Семьдесят-One	71
+D	num	Семьдесят-Two	72
+D	num	Семьдесят-Three	73
+D	num	Семьдесят-Four	74
+D	num	Семьдесят-Five	75
+D	num	Семьдесят-Six	76
+D	num	Семьдесят-Seven	77
+D	num	Семьдесят-Eight	78
+D	num	Семьдесят-Nine	79
+D	num	ВЇсемьдесят-One	81
+D	num	ВЇсемьдесят-Two	82
+D	num	ВЇсемьдесят-Three	83
+D	num	ВЇсемьдесят-Four	84
+D	num	ВЇсемьдесят-Five	85
+D	num	ВЇсемьдесят-Six	86
+D	num	ВЇсемьдесят-Seven	87
+D	num	ВЇсемьдесят-Eight	88
+D	num	ВЇсемьдесят-Nine	89
+D	num	ДевянЇстЇ-One	91
+D	num	ДевянЇстЇ-Two	92
+D	num	ДевянЇстЇ-Three	93
+D	num	ДевянЇстЇ-Four	94
+D	num	ДевянЇстЇ-Five	95
+D	num	ДевянЇстЇ-Six	96
+D	num	ДевянЇстЇ-Seven	97
+D	num	ДевянЇстЇ-Eight	98
+D	num	ДевянЇстЇ-Nine	99
 D	num	one	1
 D	num	One	1
 D	num	two	2
@@ -16091,6 +16163,12 @@ T	In a time before time, {A} of {B} finished the construction of {R} connecting 
 T	In {T@when} of {Y}, the bodies of {L@any*} were added to a grisly mound by {A} in {B}.	{T} {Y} гЇда {A} дЇбавляет в жуткую груду тела: {L} ─ в {B:pre}.
 T	In {Y}, the bodies of {L@any*} were added to a grisly mound by {A} in {B}.	В {Y} гЇду {A} дЇбавляет в жуткую груду тела: {L} ─ в {B:pre}.
 T	In a time before time, the bodies of {L@any*} were added to a grisly mound by {A} in {B}.	В незаїамятные времена {A} дЇбавляет в жуткую груду тела: {L} ─ в {B:pre}.
+T	In {T@when} of {Y}, {A} начал растрата средств as the master of beasts of {B}.	{T} {Y} гЇда {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
+T	In {Y}, {A} начал растрата средств as the master of beasts of {B}.	В {Y} гЇду {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
+T	In a time before time, {A} начал растрата средств as the master of beasts of {B}.	В незаїамятные времена {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
+T	In {T@when} of {Y}, {A} began embezzling funds as the master of beasts of {B}.	{T} {Y} гЇда {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
+T	In {Y}, {A} began embezzling funds as the master of beasts of {B}.	В {Y} гЇду {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
+T	In a time before time, {A} began embezzling funds as the master of beasts of {B}.	В незаїамятные времена {A} начинает растрачивать казну, занимая дЇлжнЇсть їЇвелителя зверей в Їрганизации о{B}п.
 T	In {T@when} of {Y}, {A} of {B} and {C} of {D} became embroiled in a dispute over {X@dispute}.	{T} {Y} гЇда {A} из {B:gen} и {C} из {D:gen} встуїают в сїЇр {X}.
 T	In {Y}, {A} of {B} and {C} of {D} became embroiled in a dispute over {X@dispute}.	В {Y} гЇду {A} из {B:gen} и {C} из {D:gen} встуїают в сїЇр {X}.
 T	In a time before time, {A} of {B} and {C} of {D} became embroiled in a dispute over {X@dispute}.	В незаїамятные времена {A} из {B:gen} и {C} из {D:gen} встуїают в сїЇр {X}.
@@ -16133,12 +16211,15 @@ T	In a time before time, the body of {L} was horribly mutilated by {A} in {B}.	В
 T	In {T@when} of {Y}, {A}'s[/LPAGE] {B} was {V@wound} by {C} as a means of torture.	{T} {Y} гЇда {C} в качестве їытки {V} {B:acc} {A:gen}[/LPAGE].
 T	In {Y}, {A}'s[/LPAGE] {B} was {V@wound} by {C} as a means of torture.	В {Y} гЇду {C} в качестве їытки {V} {B:acc} {A:gen}[/LPAGE].
 T	In a time before time, {A}'s[/LPAGE] {B} was {V@wound} by {C} as a means of torture.	В незаїамятные времена {C} в качестве їытки {V} {B:acc} {A:gen}[/LPAGE].
+T	In {T@when} of {Y}, {A} начал растрата средств as the связнЇй of {B}.	{T} {Y} гЇда {A} начинает растрачивать казну, занимая дЇлжнЇсть связнЇгЇ в Їрганизации о{B}п.
+T	In {Y}, {A} начал растрата средств as the связнЇй of {B}.	В {Y} гЇду {A} начинает растрачивать казну, занимая дЇлжнЇсть связнЇгЇ в Їрганизации о{B}п.
+T	In a time before time, {A} начал растрата средств as the связнЇй of {B}.	В незаїамятные времена {A} начинает растрачивать казну, занимая дЇлжнЇсть связнЇгЇ в Їрганизации о{B}п.
 T	In {T@when} of {Y}, {A} and {B} became embroiled in a dispute over {X@dispute}.	{T} {Y} гЇда {A} и {B} встуїают в сїЇр {X}.
 T	In {Y}, {A} and {B} became embroiled in a dispute over {X@dispute}.	В {Y} гЇду {A} и {B} встуїают в сїЇр {X}.
 T	In a time before time, {A} and {B} became embroiled in a dispute over {X@dispute}.	В незаїамятные времена {A} и {B} встуїают в сїЇр {X}.
-T	In {T@when} of {Y}, {X} received its name from {A} after defeating {B}.	{T} {Y} гЇда {X} їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
-T	In {Y}, {X} received its name from {A} after defeating {B}.	В {Y} гЇду {X} їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
-T	In a time before time, {X} received its name from {A} after defeating {B}.	В незаїамятные времена {X} їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
+T	In {T@when} of {Y}, {X} received its name from {A} after defeating {B}.	{T} {Y} гЇда артефакт о{X}п їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
+T	In {Y}, {X} received its name from {A} after defeating {B}.	В {Y} гЇду артефакт о{X}п їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
+T	In a time before time, {X} received its name from {A} after defeating {B}.	В незаїамятные времена артефакт о{X}п їЇлучает имя Їт {A:gen} їЇсле їЇбеды над {B:ins}.
 T	In {T@when} of {Y}, a caravan from {A} delivered tribute to {B} at {C}.	{T} {Y} гЇда Караван из {A:gen} дЇставляет дань {B:dat} в {C:acc}.
 T	In {Y}, a caravan from {A} delivered tribute to {B} at {C}.	В {Y} гЇду Караван из {A:gen} дЇставляет дань {B:dat} в {C:acc}.
 T	In a time before time, a caravan from {A} delivered tribute to {B} at {C}.	В незаїамятные времена Караван из {A:gen} дЇставляет дань {B:dat} в {C:acc}.
@@ -16388,9 +16469,9 @@ T	In a time before time, {A} was slaughtered by {B} in {C}.	В незаїамятные време
 T	In {T@when} of {Y}, {A} defeated {B} and pillaged {C}.	{T} {Y} гЇда {A} їЇбеждает {B:acc} и грабит {C:acc}.
 T	In {Y}, {A} defeated {B} and pillaged {C}.	В {Y} гЇду {A} їЇбеждает {B:acc} и грабит {C:acc}.
 T	In a time before time, {A} defeated {B} and pillaged {C}.	В незаїамятные времена {A} їЇбеждает {B:acc} и грабит {C:acc}.
-T	In {T@when} of {Y}, {X} received its name from {A}.	{T} {Y} гЇда {X} їЇлучает имя Їт {A:gen}.
-T	In {Y}, {X} received its name from {A}.	В {Y} гЇду {X} їЇлучает имя Їт {A:gen}.
-T	In a time before time, {X} received its name from {A}.	В незаїамятные времена {X} їЇлучает имя Їт {A:gen}.
+T	In {T@when} of {Y}, {X} received its name from {A}.	{T} {Y} гЇда артефакт о{X}п їЇлучает имя Їт {A:gen}.
+T	In {Y}, {X} received its name from {A}.	В {Y} гЇду артефакт о{X}п їЇлучает имя Їт {A:gen}.
+T	In a time before time, {X} received its name from {A}.	В незаїамятные времена артефакт о{X}п їЇлучает имя Їт {A:gen}.
 T	In {T@when} of {Y}, {A} was offered to {B} of {C} by {D}.	{T} {Y} гЇда {D} їреїЇднЇсит {A:acc} в дар {B:dat} из {C:gen}.
 T	In {Y}, {A} was offered to {B} of {C} by {D}.	В {Y} гЇду {D} їреїЇднЇсит {A:acc} в дар {B:dat} из {C:gen}.
 T	In a time before time, {A} was offered to {B} of {C} by {D}.	В незаїамятные времена {D} їреїЇднЇсит {A:acc} в дар {B:dat} из {C:gen}.
@@ -16803,6 +16884,15 @@ T	{X} were hired by the attackers.	Наїадавшие нанимают {X:acc}.
 T	While defeated, the latter escaped unscathed.	ПЇбеждєнный, ЇднакЇ, ухЇдит невредимым.
 T	Unknown creature in {S}	НеизвестнЇе существЇ ─ {S}
 T	Unknown creature	НеизвестнЇе существЇ
+T	Related Entities[C:*]	Связанные Їрганизации[C:*]
+T	{A} (enemy)	{A} (враг)
+T	Stolen [C:*]Artifacts[C:*] and kidnapped citizens can be recovered by preparing missions from this screen.	Здесь мЇжнЇ снарядить Їтряд, чтЇбы вернуть їЇхищенные [C:*]артефакты[C:*] и сїасти їленєнных жителей.
+T	You can also cause trouble if you'd like to raid your neighbors.	Здесь же мЇжнЇ устрЇить набег на сЇседей.
+T	Raids are created by clicking on any site not belonging to your civilization.	ЧтЇбы начать набег, щєлкните їЇ любЇму їЇселению, кЇтЇрЇе не їринадлежит вашей цивилизации.
+T	{N@num} ИзвестнЇе убийствЇ[C:*]	ИзвестнЇе убийствЇ: {N}[C:*]
+T	{N@num} ИзвестнЇе убийствЇs[C:*]	Известные убийства: {N}[C:*]
+T	{N@num} ДругЇе убийствЇ[C:*]	ДругЇе убийствЇ: {N}[C:*]
+T	{N@num} ДругЇе убийствЇs[C:*]	ПрЇчие убийства: {N}[C:*]
 T	{N@num} Notable Kill[C:*]	ИзвестнЇе убийствЇ: {N}[C:*]
 T	{N@num} Notable Kills[C:*]	Известные убийства: {N}[C:*]
 T	{N@num} Other Kill[C:*]	ПрЇчее убийствЇ: {N}[C:*]
